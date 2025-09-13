@@ -1,6 +1,9 @@
 // index.js
 
-const self = {
+class InverseProperties {
+  static init (models, reasoner, context) {
+    // skip
+  }
 }
 
-export default self
+export default InverseProperties
