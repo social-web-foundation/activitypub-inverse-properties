@@ -1,0 +1,27 @@
+{
+  "name": "activitypub-inverse-properties",
+  "version": "0.1.0",
+  "description": "ActivityStreams extension for inverse properties (FEP 5711)",
+  "keywords": [
+    "activitypub",
+    "activitystreams",
+    "fep",
+    "fep5711",
+    "inverse",
+    "inboxof",
+    "outboxof",
+    "followersof",
+    "followingof",
+    "likedof",
+    "likesof",
+    "repliesof",
+    "sharesof"
+  ],
+  "license": "Apache-2.0",
+  "author": "Evan Prodromou <evanp@socialwebfoundation.org>",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
